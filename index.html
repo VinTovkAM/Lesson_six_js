@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal window</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button id="open__modal">Модальное окно</button>
+  <div id="close" class="container">
+      <div id="close" class="modal">
+          <div class="modal__header">
+              <span class="logo">Logo</span>
+              <img class="image__close" src="img/close-x-svgrepo-com.svg">
+          </div>
+          <form class="modal__form">
+              <input id="name" class="modal__name" value="">
+              <input id="surname" class="modal__surname" value="">
+              <div class="button__form">
+                 <button id="close" class="send__button" disabled>Отправить</button>
+              </div>
+          </form>
+      </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
